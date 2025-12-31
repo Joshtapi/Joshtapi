@@ -83,6 +83,7 @@ Técnico en Diseño y Desarrollo de Software (2020 – 2024)
 ## 📊 GitHub Activity
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Joshtapi\&show_icons=true\&theme=merko\&hide_border=true)
+
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Joshtapi\&layout=compact\&theme=merko\&hide_border=true)
 
 ---
